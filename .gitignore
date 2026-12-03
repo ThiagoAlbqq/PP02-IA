@@ -1,0 +1,15 @@
+.venv/
+dados_mnist/
+__pycache__/
+*.pyc
+*.pyo
+entregaveis/
+*.pdf
+*.psd
+*.ipynb
+png/
+data/
+extrair_psd.py
+base_quadro/cenas/
+scripts/gerar_entregaveis.py
+scripts/gerar_latex.py
